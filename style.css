@@ -4,6 +4,9 @@
 }
 body{
     font-family: "a";
+    background-image: url("plaid.png");
+    overflow: hidden;
+    
 }
 .c{
     display: flex;
@@ -12,4 +15,62 @@ body{
     justify-content: center;
     text-align: center;
     min-height: 100vh;
+    letter-spacing: 3px;
+}
+*{
+    box-sizing: border-box;
+    font-family: "a";
+}
+h1{
+    color: #F7D98C;
+}
+#count{
+    color: #F7D98C;
+}
+#tree{
+    position: relative;
+    width: fit-content;
+    margin: 32px auto;
+    background: #111111;
+    border-radius: 15px;
+    padding: 8px;
+}
+#treei{
+    display: block;
+    height: auto;
+    max-width: 80vw;
+}
+#tree.plaing{
+    outline: 3px dashed gold;
+}
+.outline{
+    background: transparent;
+    color: inherit;
+}
+.gift{
+    position: absolute;
+    transform: translate(-50%,-50%);
+}
+.gift:hover{
+    transform:translate(-50%,-50%);
+} 
+#tree.plaing .gift{
+    pointer-events: none;
+}
+button{
+    color: #F7D98C;
+    background-color: #280F12;
+    border: 2px dashed #F7D98C;
+    padding: 10px;
+    border-radius: 4px ;
+    transition: background-color 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out;
+
+}
+button:hover{
+    color: #280F12;
+    background-color: #F7D98C;
+    border: 2px dashed #280F12;
+    transform: translateY(-10px);
+
 }
