@@ -6,6 +6,7 @@ body{
     font-family: "a";
     background-image: url("plaid.png");
     overflow: hidden;
+     min-height: 100vh;
     
 }
 .c{
@@ -14,7 +15,7 @@ body{
     align-items: center;
     justify-content: center;
     text-align: center;
-    min-height: 100vh;
+   
     letter-spacing: 3px;
 }
 *{
