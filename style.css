@@ -7,6 +7,11 @@ body{
     background-image: url("plaid.png");
     overflow: hidden;
      min-height: 100vh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+
     
 }
 .c{
@@ -17,6 +22,52 @@ body{
     text-align: center;
    
     letter-spacing: 3px;
+}
+#form{
+    background-color: #280F12;
+    border: 2px dashed #F7D98C;
+    border-radius: 12px;
+    
+}
+dialog::backdrop{
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: sepia(80);
+}
+
+.fb{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+    text-align: left;
+    padding: 8px;
+    letter-spacing: 3px;
+    gap:4px;
+
+}
+#hint{
+    color: #F7D98C;
+}
+
+textarea, #nameInput{
+    background-color: #542026;
+    color: #F7D98C;
+    padding: 8px;
+    border: 2px dashed #F7D98C;
+    border-radius: 12px;
+    font-size: 20px;
+}
+#form{
+    padding-left: 16px;
+    padding-right: 16px;
+}
+.b{
+    padding-bottom: 16px;
+    gap: 30px;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
 *{
     box-sizing: border-box;
@@ -43,10 +94,12 @@ h1{
 }
 #tree.plaing{
     outline: 3px dashed gold;
+    
 }
 .outline{
     background: transparent;
     color: inherit;
+    color: #F7D98C;
 }
 .gift{
     position: absolute;
@@ -74,4 +127,23 @@ button:hover{
     border: 2px dashed #280F12;
     transform: translateY(-10px);
 
+}
+dialog{
+    background: transparent;
+    padding: none;
+    color: #F7D98C;
+    border: none;
+}
+#readBox{
+    color: #F7D98C;
+    background-color: #280F12;
+    border: 2px dashed #F7D98C;
+    padding: 10px;
+    border-radius: 4px ;
+    min-height: 45vh;
+    min-width: 45vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }

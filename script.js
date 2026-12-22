@@ -13,7 +13,7 @@ const notebook = firebase.database().ref("gifts");
 const tree=document.getElementById("tree");
 const count=document.getElementById("count");
 const hint=document.getElementById("hint");
-const ornBtn=document.getElementById("ornBtn");
+const ornBtn=document.getElementById("ornbtn");
 const cancelBtn=document.getElementById("cancelBtn");
 const writeBox=document.getElementById("writeBox");
 const form=document.getElementById("form");
@@ -39,7 +39,7 @@ function showGift(gift){
     image.addEventListener("click",function(){
         readGift.src=gift.picture;
         readMessage.textContent=gift.message;
-        readName.textContent="from"+gift.name;
+        readName.textContent="from "+gift.name;
         readBox.showModal();
     });
     tree.appendChild(image);
@@ -78,11 +78,11 @@ tree.addEventListener("click",function(event){
 
 form.addEventListener("submit",function(event){
     event.preventDefault();
-    const pic=form.querySelector("input[name='gift']:checked").ariaValueMax;
+    const pic=form.querySelector("input[name='gift']:checked").value;
     notebook.push({
-        name: nameInput.ariaValueMax.trim;
-        message=messageInput.ariaValueMax.trim();
-        picture=pic,
+        name: nameInput.value.trim(),
+        message:messageInput.value.trim(),
+        picture:pic,
         x:tapX,
         y:tapY
     });

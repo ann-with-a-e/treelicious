@@ -21,23 +21,30 @@
     </div>
     <dialog id="writeBox">
         <form id="form">
-            <h2>Leave me a note :]</h2>
+            <h2><u>Leave me a note :]</u></h2>
             <p>Now, which ornament do you want? :3c</p>
-            <div id="picker">
-                <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png"></label>
-                <label><input type="radio" name="gift" value="gift2.png" ><img src="gift2.png"></label>
-                <label><input type="radio" name="gift" value="gift3.png" ><img src="gift3.png"></label>
-                <label><input type="radio" name="gift" value="gift4.png" ><img src="gift4.png"></label>
-                <label><input type="radio" name="gift" value="gift5.png" ><img src="gift5.png"></label>
+            <div id="picker" style="gap:4px">
+                <label><input type="radio" name="gift" value="gift1.png" checked class="orn"><img src="gift1.png"></label>
+                <label><input type="radio" name="gift" value="gift2.png" class="orn"><img src="gift2.png"></label>
+                <label><input type="radio" name="gift" value="gift3.png" class="orn"><img src="gift3.png"></label>
+                <label><input type="radio" name="gift" value="gift4.png" class="orn"><img src="gift4.png"></label>
+                <label><input type="radio" name="gift" value="gift5.png" class="orn"><img src="gift5.png"></label>
 
             </div>
-            <label for="nameInput">Who dis?</label>
-            <input id="nameInput" type="text" maxlength="45" required>
-            <label for="messageInput">yummy note nom nom</label>
-            <textarea id="messageInput"  maxlength="600" rows="4" required></textarea>
-            <p class="note">ps-i don't like mint</p>
-            <button type="submit">Decor time!</button>
-            <button type="button" id="formCancel" class="outline">leave?</button>
+            <div class="fb">
+                <label for="nameInput">Who dis?</label>
+                <input id="nameInput" type="text" maxlength="45" required>
+                <label for="messageInput">yummy note nom nom</label>
+                <textarea id="messageInput"  maxlength="600" rows="4" required></textarea>
+                <p class="note">ps-i don't like mint</p>
+                
+            </div>
+            <div class="b">
+                <button type="submit">Decor time!</button>
+                <button type="button" id="formCancel" class="outline">leave?</button>
+            </div>
+            
+            
             
         </form>
     </dialog>
