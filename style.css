@@ -5,7 +5,7 @@
 body{
     font-family: "a";
     background-image: url("plaid.png");
-    overflow: hidden;
+    overflow-x: hidden;
      min-height: 100vh;
     background-size: 100% 100%;
     background-repeat: no-repeat;
